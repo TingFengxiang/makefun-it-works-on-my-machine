@@ -1,16 +1,13 @@
 #!/usr/bin/env python3
-"""Entry for make.fun "It Works on My Machine: One Line Excuse" bounty.
+"""One-line excuse, assembled from its three beats."""
 
-Prints the entry text (one line, under the 200-character cap).
-"""
+CLAIM = "It works on my machine"
+FOSSIL_STACK = "— the only laptop on Earth still running Node 16, a .env from March,"
+UNCLEARED_CACHE = "and a cache nobody has cleared since the demo."
 
-# The excuse is built from its three beats, so the joke's shape is visible
-# in the code as well as in the line:
-#   - the setup: it works on my machine
-#   - the confession: the exact fossil stack that makes it true
-#   - the punch: the cache nobody cleared since the demo
-SETUP = "It works on my machine"
-CONFESSION = "— the only laptop on Earth still running Node 16, a .env from March,"
-PUNCH = "and a cache nobody has cleared since the demo."
+def excuse_line():
+    return " ".join([CLAIM, FOSSIL_STACK, UNCLEARED_CACHE])
 
-print(f"{SETUP} {CONFESSION} {PUNCH}")
+
+if __name__ == "__main__":
+    print(excuse_line())
